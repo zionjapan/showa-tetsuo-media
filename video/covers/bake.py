@@ -12,6 +12,23 @@ TITLES = {15: '47年、雨の中で待っていた人', 16: '昭和の男、令�
           36: '鬼塚との再戦が決まった', 37: '再戦会見で王者が宣言', 38: 'ハルさんと1979年の夏', 39: '天才が教えた王者の弱点',
           40: '雪の中の昭和特訓', 41: '再戦前日の計量', 42: '再戦ゴング、今度は見えてる', 43: '1R終了、王者の目が変わる',
           44: '金網際、ジジイは笑う', 45: '最終ラウンド、残り10秒', 46: '昭和ゲンコツで王座奪取', 47: '王者になった夜、ハルさんと'}
+# 11/29 ボス「やる」：表紙は中身の一言を大きく、#番号は小さく（フォロー外の人に何の動画か一目で分かるように）
+HOOKS = {40: '雪の中、/裸で走るジジイ', 41: '計量で王者と/にらみ合うジジイ', 42: '王者の豪腕を/見切るジジイ',
+         43: '無敗の王者が/本気になった', 44: '連打されても/笑うジジイ', 45: '残り10秒、/殴り合うジジイ',
+         46: '昭和ゲンコツ、/最後の一発', 47: 'ベルトより/大事な人'}
+
+def draw_title(d, n):
+    def t(txt, y, sz, col):
+        f = ImageFont.truetype(F, sz)
+        while d.textlength(txt, font=f) > 1010: sz -= 4; f = ImageFont.truetype(F, sz)
+        d.text(((W - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=col, stroke_width=12, stroke_fill='black')
+    if n in HOOKS:
+        lines = HOOKS[n].split('/')
+        t(f'昭和から来た男 #{n}', 890, 76, Y)
+        for i, ln in enumerate(lines): t(ln, 1010 + i * 175, 150, 'white')
+    else:
+        t('昭和から来た男', 900, 130, 'white'); t(f'#{n}', 1050, 260, Y); t(TITLES.get(n, ''), 1380, 80, 'white')
+
 HOLD = 1.0  # 表紙を出す秒数（0.3秒だと表紙に拾われなかった）
 
 def cover(n, src, out):
@@ -21,11 +38,7 @@ def cover(n, src, out):
     im = ImageEnhance.Brightness(Image.open(tmp).convert('RGB')).enhance(0.85).convert('RGBA'); os.remove(tmp)
     ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(ov).rectangle((0, 840, W, 1700), fill=(0, 0, 0, 255))
     im = Image.alpha_composite(im, ov).convert('RGB'); d = ImageDraw.Draw(im)
-    def t(txt, y, sz, col):
-        f = ImageFont.truetype(F, sz)
-        while d.textlength(txt, font=f) > 1010: sz -= 4; f = ImageFont.truetype(F, sz)
-        d.text(((W - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=col, stroke_width=12, stroke_fill='black')
-    t('昭和から来た男', 900, 130, 'white'); t(f'#{n}', 1050, 260, Y); t(TITLES.get(n, ''), 1380, 80, 'white')  # 一覧の再生数の表示にかぶらないよう上寄せ
+    draw_title(d, n)
     im.save(out, quality=92)
 
 def bake(n):

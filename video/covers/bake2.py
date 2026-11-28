@@ -5,17 +5,13 @@ import subprocess, sys, glob
 from PIL import Image, ImageDraw, ImageFont
 R = '/home/claude/showa-tetsuo-media/'; W, H = 1080, 1920
 F = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'; Y = (255, 210, 60)
-sys.path.insert(0, R + 'video/covers'); from bake import TITLES
+sys.path.insert(0, R + 'video/covers'); from bake import TITLES, draw_title
 SECS = 3.0
 
 def band(n, out):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rectangle((0, 840, W, 1700), fill=(0, 0, 0, 255))
-    def t(txt, y, sz, col):
-        f = ImageFont.truetype(F, sz)
-        while d.textlength(txt, font=f) > 1010: sz -= 4; f = ImageFont.truetype(F, sz)
-        d.text(((W - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=col, stroke_width=12, stroke_fill='black')
-    t('昭和から来た男', 900, 130, 'white'); t(f'#{n}', 1050, 260, Y); t(TITLES.get(n, ''), 1380, 80, 'white')
+    draw_title(d, n)
     im.save(out)
 
 def run(n):
