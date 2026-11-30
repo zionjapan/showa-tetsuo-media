@@ -144,3 +144,4 @@
 ## オールスターダンス（11/30 ボス「だして」）
 - お手本 video/dance/refs/ref_allstar12_noface.mp4（12秒・UIを切って顔モザイク）、最初のコマ posts/single/allstar/ref_first.png
 - 前の左（ピンクのスーツ）→鉄男 白スーツ・サングラスあり、前の右（柄シャツ）→ZERO。後ろの人はお手本のまま入れ替えない。12秒を切らない
+- 11/30 18:12 オールスター依頼 xiVQPs1ToRmVjrualfYC（allstar_first＋tetsuo_front＋zero_original＋onizuka_front＋ref_allstar12_noface、12秒720p 音なし）。ZEROの顔は最初に戦ったタトゥーのZERO（posts/identity/zero_original.png）に統一
