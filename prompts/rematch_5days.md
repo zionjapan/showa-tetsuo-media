@@ -49,3 +49,4 @@ A BreakingDown-style fighter entrance. The tall square punch-perm fighter with a
 - #43 os1nvudrmVcLeXIsjVSg（43-1最初＋43-2＋43-3＋tetsuo/onizuka/zero_front、10秒720p 音なし）
 - #44 ubMnYmnP2MLMr6IfwlDf（44-2最初＋44-3＋tetsuo/onizuka_front、10秒720p 音なし）
 - 11/30 15:07 #43・#44 動画入りで完成（各18秒）。Metricool 12/6 #43・12/7 #44 も動画入りに差し替え（新id 447230145/447230158/447230185/447230208）
+- 11/30 #42：鬼塚の入場・にらみ合い（因縁の再戦→ゴング）を足して36秒。フックの画像を左右反転（#39「右を打つ瞬間、左あごが空く」に合わせて、鬼塚の左あごに当たるように）。ボス「文字と違うのはやめて」
