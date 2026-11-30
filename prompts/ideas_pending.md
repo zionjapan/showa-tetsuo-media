@@ -145,3 +145,7 @@
 - お手本 video/dance/refs/ref_allstar12_noface.mp4（12秒・UIを切って顔モザイク）、最初のコマ posts/single/allstar/ref_first.png
 - 前の左（ピンクのスーツ）→鉄男 白スーツ・サングラスあり、前の右（柄シャツ）→ZERO。後ろの人はお手本のまま入れ替えない。12秒を切らない
 - 11/30 18:12 オールスター依頼 xiVQPs1ToRmVjrualfYC（allstar_first＋tetsuo_front＋zero_original＋onizuka_front＋ref_allstar12_noface、12秒720p 音なし）。ZEROの顔は最初に戦ったタトゥーのZERO（posts/identity/zero_original.png）に統一
+
+## パルクール 壁登り（11/30 ボス録画「つくる」）Brodie Pawson #parkour #tiktok 138.1万いいね
+- お手本 video/dance/refs/ref_parkour10_nohead.mp4（0.77秒〜約10秒・UIを切って頭モザイク）3回の挑戦（裸＋キャップ／黒タンク／黒Tシャツ）。最初のコマ posts/single/parkour/ref_first.png
+- 鉄男：えんじのジャージ＋白ハチマキ（3場面とも同じ服）、サングラスなし、場所はお手本のビルの壁のまま
