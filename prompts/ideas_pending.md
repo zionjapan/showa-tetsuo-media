@@ -140,3 +140,7 @@
 - 11/30 10:31 作り直し依頼 RW3FZJukAuESwPnvUfJE（音なしのお手本・generateAudio=false）
 - 11/30 10:44 ボス「曲はこっちでつけるから無音でいい」（つないだ曲が途中で変）→ ランウェイは無音版 runway_cut8_mute.mp4。切った動画に曲を後から入れるときはボスがTikTokで付ける
 - 11/30 10:45 ランウェイ完成・ストック（ボス「ストックとして取っといて」）：video/dance/runway_cut8_mute.mp4（約10.3秒・無音、曲はボスがTikTokで付ける）／表紙 video/dance/runway_cover.jpg「昭和の男、パリコレに出る」。出す日は未定
+
+## オールスターダンス（11/30 ボス「だして」）
+- お手本 video/dance/refs/ref_allstar12_noface.mp4（12秒・UIを切って顔モザイク）、最初のコマ posts/single/allstar/ref_first.png
+- 前の左（ピンクのスーツ）→鉄男 白スーツ・サングラスあり、前の右（柄シャツ）→ZERO。後ろの人はお手本のまま入れ替えない。12秒を切らない
