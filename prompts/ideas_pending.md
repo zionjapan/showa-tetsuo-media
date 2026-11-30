@@ -160,3 +160,4 @@
 - お手本 video/dance/refs/ref_juggle25_nohead.mp4（0.56〜25.1秒＝24.6秒、文字を切って頭モザイク）。最初のコマ posts/single/juggle/ref_first25.png。25秒720p音なしで3,255
 - 後ろの人（ピンクのシャツの人たち）は出さない
 - 11/30 22:20 ジャグリング依頼 Z1ATfq62FEEgGva8Avq1（tetsuo_first25＋tetsuo_front＋ref_juggle25_nohead、25秒720p 音なし、3,255）
+- 11/30 ジャグリングできた juggle_raw.mp4（25秒・無音）：後ろに人なし、カメラが引くのもお手本どおり、顔は鉄男・サングラスあり。最初の2秒は髪がやや丸め
