@@ -159,3 +159,4 @@
 ## ジャグリング（11/30 22:11 ボス「一つめだな」＝元の録画を使う、「後ろの人を…無くすか」）
 - お手本 video/dance/refs/ref_juggle25_nohead.mp4（0.56〜25.1秒＝24.6秒、文字を切って頭モザイク）。最初のコマ posts/single/juggle/ref_first25.png。25秒720p音なしで3,255
 - 後ろの人（ピンクのシャツの人たち）は出さない
+- 11/30 22:20 ジャグリング依頼 Z1ATfq62FEEgGva8Avq1（tetsuo_first25＋tetsuo_front＋ref_juggle25_nohead、25秒720p 音なし、3,255）
