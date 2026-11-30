@@ -150,3 +150,4 @@
 - お手本 video/dance/refs/ref_parkour10_nohead.mp4（0.77秒〜約10秒・UIを切って頭モザイク）3回の挑戦（裸＋キャップ／黒タンク／黒Tシャツ）。最初のコマ posts/single/parkour/ref_first.png
 - 鉄男：えんじのジャージ＋白ハチマキ（3場面とも同じ服）、サングラスなし、場所はお手本のビルの壁のまま
 - 11/30 19:36 パルクール依頼 9XtPse9MwG5b4xrx4SaV（tetsuo_first＋tetsuo_front_nosg＋tetsuo_body＋ref_parkour10_nohead、10秒720p 音なし、約1,300）。ボス「顔が変とかならないように気をつけてね」→ 顔は崩れない・別人にならないと強く指示、できたら顔のアップで全コマ確認
+- 11/30 パルクール完成 video/dance/parkour_raw.mp4（10秒・無音）。顔OK（サングラスなし・出っ歯・歯を食いしばる）、髪は四角のまま、3回ともえんじのジャージ
