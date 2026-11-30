@@ -138,3 +138,4 @@
 - 11/30 10:05 ランウェイ依頼 j2NaAg8GAaqriUCDzaPn（tetsuo_seat＝最初のコマ＋tetsuo_walk＋tetsuo_front＋ref_runway12_noface、12秒720p 9:16 音あり）。お手本：ref_1128_1816_raw の0.65秒〜、上の文字と左のプレゼント絵をぼかし、顔と後ろ姿の頭をモザイク
 - 11/30 10:30 j2NaAg8GAaqriUCDzaPn 失敗：出力の音が著作権の曲に似ていると止められた（OutputAudioSensitiveContentDetected）。クレジットは引かれていない。次は お手本の音を抜いた ref_runway12_noface_mute.mp4 ＋ generateAudio=false、曲は後で自分で入れる
 - 11/30 10:31 作り直し依頼 RW3FZJukAuESwPnvUfJE（音なしのお手本・generateAudio=false）
+- 11/30 10:44 ボス「曲はこっちでつけるから無音でいい」（つないだ曲が途中で変）→ ランウェイは無音版 runway_cut8_mute.mp4。切った動画に曲を後から入れるときはボスがTikTokで付ける
