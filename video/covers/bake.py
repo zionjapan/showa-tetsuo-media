@@ -23,9 +23,9 @@ def draw_title(d, n):
         while d.textlength(txt, font=f) > 1010: sz -= 4; f = ImageFont.truetype(F, sz)
         d.text(((W - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=col, stroke_width=12, stroke_fill='black')
     if n in HOOKS:
-        lines = HOOKS[n].split('/')
-        t(f'昭和から来た男 #{n}', 890, 76, Y)
-        for i, ln in enumerate(lines): t(ln, 1010 + i * 175, 150, 'white')
+        lines = HOOKS[n].split('/')  # 11/30 ボス「番号で分かるようになってたのに」→ 番号も大きく
+        t('昭和から来た男', 875, 70, 'white'); t(f'#{n}', 950, 230, Y)
+        for i, ln in enumerate(lines): t(ln, 1205 + i * 140, 120, 'white')
     else:
         t('昭和から来た男', 900, 130, 'white'); t(f'#{n}', 1050, 260, Y); t(TITLES.get(n, ''), 1380, 80, 'white')
 
