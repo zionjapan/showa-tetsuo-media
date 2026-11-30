@@ -48,3 +48,4 @@ A BreakingDown-style fighter entrance. The tall square punch-perm fighter with a
 ## 11/30 #43・#44も動画に（ボス「作ろう」）
 - #43 os1nvudrmVcLeXIsjVSg（43-1最初＋43-2＋43-3＋tetsuo/onizuka/zero_front、10秒720p 音なし）
 - #44 ubMnYmnP2MLMr6IfwlDf（44-2最初＋44-3＋tetsuo/onizuka_front、10秒720p 音なし）
+- 11/30 15:07 #43・#44 動画入りで完成（各18秒）。Metricool 12/6 #43・12/7 #44 も動画入りに差し替え（新id 447230145/447230158/447230185/447230208）
