@@ -58,3 +58,4 @@
 - 組み技＋ミット：video/dance/refs/ref_grapple9_noface.mp4（2.35秒〜、約9秒、画面の文字を切って顔モザイク）。最初のコマ posts/single/mma/grapple_ref_first.png（後ろ姿で向かい合う）。鉄男は黒Tシャツ・黒短パン、昭和の古いジム（マット）、相手はZERO
 - タイヤ＋バーベル：video/dance/refs/ref_tire13_noface.mp4（0.8秒〜、約13秒）。最初のコマ posts/single/mma/tire_ref_first.png（こっちへ歩いてくる）。鉄男はエンジのジャージ＋白ハチマキ、河原
 - 11/30 15:17 依頼：組み技＋ミット uPlIZ44WmCqwCmjuND97（9秒）／タイヤ＋バーベル bobE3Jch4SX7S1lUeSBT（13秒）。720p・音なし。タイヤは丸サングラスあり（#40の雪の特訓と同じ）
+- 11/30 15:42 作り直し（ボス「タイヤはやめて、組み技とミット打ちだけやってみて」）：組み技だけ5秒 gfvt0jQxy3jsc4BVAROT（ref_grapple_throw 0〜4.4秒・顔はtetsuo_front_nosg・サングラス禁止・真剣な顔、650）。ミット打ちはお手本のミット部分が打つ人がほぼ画面外なので使えない → 正面から打つ鉄男の最初のコマ画像（ChatGPT）を作ってから別に5秒
