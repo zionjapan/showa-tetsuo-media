@@ -139,3 +139,4 @@
 - 11/30 10:30 j2NaAg8GAaqriUCDzaPn 失敗：出力の音が著作権の曲に似ていると止められた（OutputAudioSensitiveContentDetected）。クレジットは引かれていない。次は お手本の音を抜いた ref_runway12_noface_mute.mp4 ＋ generateAudio=false、曲は後で自分で入れる
 - 11/30 10:31 作り直し依頼 RW3FZJukAuESwPnvUfJE（音なしのお手本・generateAudio=false）
 - 11/30 10:44 ボス「曲はこっちでつけるから無音でいい」（つないだ曲が途中で変）→ ランウェイは無音版 runway_cut8_mute.mp4。切った動画に曲を後から入れるときはボスがTikTokで付ける
+- 11/30 10:45 ランウェイ完成・ストック（ボス「ストックとして取っといて」）：video/dance/runway_cut8_mute.mp4（約10.3秒・無音、曲はボスがTikTokで付ける）／表紙 video/dance/runway_cover.jpg「昭和の男、パリコレに出る」。出す日は未定
