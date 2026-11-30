@@ -44,3 +44,7 @@ A BreakingDown-style fighter entrance. The tall square punch-perm fighter with a
 
 - 11/28 20:21 Metricool：11/29 #36・11/30 #37（IG/YT 19:30・X 21:00）の動画を修正版 *_cover.mp4 に差し替え（11/19作成の初版のままだった）。新id 445349738/445349755/445349792/445349819。11/30には11/24作成の#37下書き（draft）も2件残っている（公開されない）
 - 11/29 6:00 朝チェック：Metricool 12/7 が旧#44（王座奪取＝今の#46の中身）のままだった → 新#44「金網際、ジジイは笑う」（2026-12-03_tiktok44_cover.mp4）に差し替え。新id 445816373/445816406。OpenArt残高1,180
+
+## 11/30 #43・#44も動画に（ボス「作ろう」）
+- #43 os1nvudrmVcLeXIsjVSg（43-1最初＋43-2＋43-3＋tetsuo/onizuka/zero_front、10秒720p 音なし）
+- #44 ubMnYmnP2MLMr6IfwlDf（44-2最初＋44-3＋tetsuo/onizuka_front、10秒720p 音なし）
