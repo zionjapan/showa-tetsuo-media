@@ -49,7 +49,7 @@
 ## 12/2〜12/10 単発の出す順（12/1 ボス「案1にしよう」）
 - 12/2(水)12時 パルクール（parkour_final.mp4・parkour_cover.jpg）→ 12/1 ボスがTikTok予約
 - 12/4(金)12時 ジャグリング（juggle2_raw.mp4・juggle_cover.jpg）→ 12/1 ボスがTikTok予約
-- 12/6(日)12時 口パク「令和の基準に合わせねぇ」（kijun_final.mp4、曲 Fuck this fuck that／fuzzybuttbassel）：王者になった翌日
+- 12/5(土)12時 口パク「令和の基準に合わせねぇ」（kijun_final.mp4、曲 Fuck this fuck that／fuzzybuttbassel）：再戦決着(#46 19時)の前の強気な煽り（12/1 ボスが12/6→12/5に変更）
 - 12/8(火)12時 ハイライト（MMAデビュー煽り）：#48挑戦状(12/7)の翌日。それまでに戦績を4勝1敗に直し、鬼塚再戦KOの映像を足す（無料）
 - 12/10(木)12時 ランウェイ（runway_cut8_mute.mp4・runway_cover.jpg）
 
