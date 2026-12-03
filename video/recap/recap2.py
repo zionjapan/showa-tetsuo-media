@@ -5,18 +5,26 @@ from PIL import Image, ImageEnhance, ImageDraw
 sys.argv = ['x']
 src = open(os.path.dirname(os.path.abspath(__file__)) + '/recap.py').read().replace('\nrun()', '')
 exec(src)
+
+def frame_of(src, ax, t, dur):
+    # 12/3 ボス「反復横跳びやめて」→ 横揺れ・ドン寄りをやめ、ゆっくり寄るだけ
+    z = 1.05 + 0.06 * t / dur
+    cs = max(W / src.width, H / src.height) * z
+    im = src.resize((int(src.width * cs), int(src.height * cs)), Image.BILINEAR)
+    cx = int((im.width - W) * ax); cy = int((im.height - H) * 0.2)
+    return im.crop((cx, cy, cx + W, cy + H)).convert('RGBA')
 V = R + 'video/'
 # (種類, ファイル, 横位置, 開始秒, 小見出し, 2行, 秒)
 SEG = [
-    ('img', P + '2026-10-22/shibuya.png', 0.35, 0, '1979年', ['昭和の男が', '令和の渋谷に落ちてきた'], 2.6),
-    ('img', P + '2026-10-27/ko.png', 0.45, 0, '鉄檻デビュー', ['狂犬ZEROを', '昭和ゲンコツ一発KO'], 2.6),
-    ('img', P + 'ep23/23-3_hantei.png', 0.6, 0, '無敗の王者・鬼塚', ['初めての黒星', 'ガリガリじゃ勝てねぇ'], 2.8),
-    ('vid', V + 'dance/shadow_final.mp4', 0.5, 2.0, '地獄の昭和特訓', ['雨の河川敷で', '1人シャドー'], 2.4),
-    ('vid', V + 'dance/rope_final.mp4', 0.5, 3.0, '修行の成果', ['ガリガリが', 'バキバキになった'], 2.4),
-    ('vid', V + 'fight/buzuto_ko_1080_v1.mp4', 0.5, 4.0, 'YouTuber格闘家', ['煽ってきた相手を', '一撃で沈める'], 2.8),
-    ('vid', V + 'fight/yamaarashi_ko10.mp4', 0.5, 6.5, '200kgの元力士', ['巨体も', '昭和ゲンコツで倒れた'], 2.8),
-    ('vid', V + 'fight/ep45_naguriai_raw.mp4', 0.5, 2.5, '王者・鬼塚と再戦', ['足を止めて', '殴り合い'], 2.8),
-    ('vid', V + 'fight/ep46_ko_edit.mp4', 0.5, 2.0, '残り10秒', ['昭和ゲンコツ', '新王者誕生'], 4.0),
+    ('img', P + '2026-10-22/shibuya.png', 0.35, 0, '1979年', ['昭和のケンカ屋が', '令和の渋谷にタイムスリップ'], 3.0),
+    ('img', P + '2026-10-23/scout2.png', 0.35, 0, 'ケンカの強さを見込まれ', ['格闘技の', '世界へスカウト'], 2.9),
+    ('img', P + '2026-10-27/ko.png', 0.45, 0, 'デビュー戦', ['狂犬ZEROを', '昭和ゲンコツ一発KO'], 2.9),
+    ('img', P + '2026-10-26/haru_photo.png', 0.3, 0, '銭湯で再会したのは', ['47年前に別れた', '幼なじみのハルさん'], 3.0),
+    ('img', P + 'ep23/23-3_hantei.png', 0.6, 0, '無敗の王者・鬼塚に挑むも', ['初めての', '完敗'], 2.9),
+    ('vid', V + 'dance/rope_final.mp4', 0.5, 3.0, 'ガリガリの体を鍛え直す', ['地獄の', '昭和特訓'], 2.9),
+    ('vid', V + 'fight/buzuto_ko_1080_v1.mp4', 0.5, 4.0, '生まれ変わった体で', ['強敵を', '次々KO'], 2.9),
+    ('vid', V + 'fight/ep45_naguriai_raw.mp4', 0.5, 2.5, 'そして', ['王者・鬼塚と', '因縁の再戦'], 2.9),
+    ('vid', V + 'fight/ep46_ko_edit.mp4', 0.5, 2.3, '残り10秒の昭和ゲンコツで', ['ついに', '王者になった'], 4.5),
 ]
 SHOTS = SEG  # 進み具合バー用
 END = 2.6
@@ -46,7 +54,7 @@ def run2():
             fr = frame_of(s, ax, t, dur) if kind == 'img' else frames[i].convert('RGBA')
             last = fr
             fr = Image.alpha_composite(fr, overlay(label, lines, t, idx))
-            if t < 0.07 and idx > 0: fr = Image.blend(fr, Image.new('RGBA', (W, H), (255, 255, 255, 255)), 0.55)
+            pass
             p.stdin.write(fr.convert('RGB').tobytes())
         T += dur
     e = ImageEnhance.Brightness(last.convert('RGB')).enhance(0.35); d = ImageDraw.Draw(e)
