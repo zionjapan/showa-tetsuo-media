@@ -16,13 +16,15 @@ def frame_of(src, ax, t, dur):
 V = R + 'video/'
 # (種類, ファイル, 横位置, 開始秒, 小見出し, 2行, 秒)
 SEG = [
-    ('img', P + '2026-10-22/shibuya.png', 0.35, 0, '1979年', ['昭和のケンカ屋が', '令和の渋谷にタイムスリップ'], 3.0),
-    ('img', P + '2026-10-23/scout2.png', 0.35, 0, 'ケンカの強さを見込まれ', ['格闘技の', '世界へスカウト'], 2.9),
-    ('img', P + '2026-10-27/ko.png', 0.45, 0, 'デビュー戦', ['狂犬ZEROを', '昭和ゲンコツ一発KO'], 2.9),
-    ('img', P + '2026-10-26/haru_photo.png', 0.3, 0, '銭湯で再会したのは', ['47年前に別れた', '幼なじみのハルさん'], 3.0),
-    ('img', P + 'ep23/23-3_hantei.png', 0.6, 0, '無敗の王者・鬼塚に挑むも', ['初めての', '完敗'], 2.9),
-    ('vid', V + 'dance/rope_final.mp4', 0.5, 3.0, 'ガリガリの体を鍛え直す', ['地獄の', '昭和特訓'], 2.9),
-    ('vid', V + 'fight/buzuto_ko_1080_v1.mp4', 0.5, 4.0, '生まれ変わった体で', ['強敵を', '次々KO'], 2.9),
+    ('old', P + 'ep38/38-2_natsumatsuri_1979.png', 0.95, 0, '1979年・昭和', ['ケンカ最強の男', '権藤鉄男'], 2.0),
+    ('slip', P + '2026-10-22/shibuya.png', 0.35, 0, '', [], 1.0),
+    ('img', P + '2026-10-22/shibuya.png', 0.35, 0, '目が覚めたら2026年', ['令和の渋谷に', 'タイムスリップ'], 2.4),
+    ('img', P + '2026-10-23/scout2.png', 0.35, 0, 'ケンカの強さを見込まれ', ['格闘技の', '世界へスカウト'], 2.7),
+    ('img', P + '2026-10-27/ko.png', 0.45, 0, 'デビュー戦', ['狂犬ZEROを', '昭和ゲンコツ一発KO'], 2.7),
+    ('img', P + '2026-10-26/haru_photo.png', 0.3, 0, '銭湯で再会したのは', ['47年前に別れた', '幼なじみのハルさん'], 2.8),
+    ('img', P + 'ep23/23-3_hantei.png', 0.6, 0, '無敗の王者・鬼塚に挑むも', ['初めての', '完敗'], 2.7),
+    ('vid', V + 'dance/rope_final.mp4', 0.5, 3.0, 'ガリガリの体を鍛え直す', ['地獄の', '昭和特訓'], 2.7),
+    ('vid', V + 'fight/buzuto_ko_1080_v1.mp4', 0.5, 4.0, '生まれ変わった体で', ['強敵を', '次々KO'], 2.7),
     ('vid', V + 'fight/ep45_naguriai_raw.mp4', 0.5, 2.5, 'そして', ['王者・鬼塚と', '因縁の再戦'], 2.9),
     ('vid', V + 'fight/ep46_ko_edit.mp4', 0.5, 2.3, '残り10秒の昭和ゲンコツで', ['ついに', '王者になった'], 4.5),
 ]
@@ -45,13 +47,24 @@ def run2():
                           '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20', tmp], stdin=subprocess.PIPE, stderr=subprocess.DEVNULL)
     T = 0.0; last = None
     for idx, (kind, f, ax, ss, label, lines, dur) in enumerate(SEG):
-        if kind == 'img':
+        if kind in ('img', 'old', 'slip'):
             s = Image.open(f).convert('RGB'); frames = None
+            if kind == 'old':  # 昔の写真っぽく（セピア）
+                g = s.convert('L'); s = Image.merge('RGB', [g.point(lambda v: min(255, v * 1.08 + 18)), g.point(lambda v: v * 0.95 + 8), g.point(lambda v: v * 0.78)])
+            if kind == 'slip':
+                g = old_img.convert('L'); oldf = Image.merge('RGB', [g.point(lambda v: min(255, v * 1.08 + 18)), g.point(lambda v: v * 0.95 + 8), g.point(lambda v: v * 0.78)])
         else:
             frames = vid_frames(f, ss, dur, ax)
         for i in range(int(dur * FPS)):
             t = i / FPS
-            fr = frame_of(s, ax, t, dur) if kind == 'img' else frames[i].convert('RGBA')
+            if kind == 'slip':
+                k = t / dur
+                fr = Image.blend(frame_of(oldf, 0.95, 2.0 + t, 3.0), frame_of(s, ax, 0, 2.4), min(1, k * 1.3))
+                d = ImageDraw.Draw(fr); yr = str(int(1979 + (2026 - 1979) * min(1, k * 1.15)))
+                ff = font(260); d.text(((W - d.textlength(yr, font=ff)) / 2, 760), yr, font=ff, fill=Y, stroke_width=14, stroke_fill='black')
+                p.stdin.write(fr.convert('RGB').tobytes()); continue
+            fr = frame_of(s, ax, t, dur) if kind != 'vid' else frames[i].convert('RGBA')
+            if kind == 'old': old_img = Image.open(f).convert('RGB')
             last = fr
             fr = Image.alpha_composite(fr, overlay(label, lines, t, idx))
             pass
