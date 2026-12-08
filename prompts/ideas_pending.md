@@ -184,3 +184,4 @@
 - 12/8 20:26 ボスのお手本：中庭でフットワーク（sofyellison・AI生成・3,060いいね）。保存 video/dance/refs/ref_1208_1952_raw.mp4 → ref_foot13.mp4（0.7〜13.7秒・画面の文字を切った）→ ref_foot13_nohead.mp4（頭モザイク）、OpenArt mCmCdELF4f8wiYjKcrLE。最初のコマ posts/foot/foot_ref_first.png。Seedance 13秒720p・参照4＝1,975（残高11,360）。12/13 12時の単発候補
 - 12/8 20:31 ボス「最初と最後が同じじゃない？」→ 最後の約1秒が最初と同じ客席の場面だった。9.25秒で切って最後をランウェイを歩く場面に：video/dance/runway_final.mp4（無音）
 - 12/8 22:24 フットワーク生成開始 historyId STifSQTpc87yKoCeBNAg（13秒720p・参照4、見積1,975、前の残高11,360）。最初のコマは foot_first_gpt2.png（1枚目は髪が丸く下駄→直した）
+- 12/8 22:35 フットワーク完成 video/dance/foot_raw.mp4（13秒・無音）、表紙 foot_cover.jpg「昭和の男、雪駄でステップ!!」。顔・髪・雪駄は全コマOK。12/13 12時用
