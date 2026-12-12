@@ -195,3 +195,4 @@
 - 12/12 ファンのリクエスト：トマッチ「光GENJIのパラダイス銀河踊ってください！」（#52）→ ローラースケートのダンス単発候補。グループ名・本人の見た目はまねない。曲はボスがTikTokで付ける
 
 - 12/12 13:45 ボスのお手本：中庭でバーガンディのダブルスーツの男＋女性の2人ダンス（antonian_ego・AI生成）。保存 refs/ref_1212_1345_raw.mp4 → ref_suit15.mp4（**1.5秒から15.2秒、13.8秒**。最初の胸のアップはボス「絶対間違ってる」→全身が見える所から・画面の文字を切った）→ ref_suit15_nohead.mp4（2人の頭モザイク）。**曲付き版は録画の1.5秒目から音を付ける**（refs/ref_suit15_audio.m4a は1.5秒目から切り出し済み）。最初のコマ posts/suit/suit_ref_first.png（両手を上げた全身）。12/12 14:20 ボス：相手役は舎弟、服は白のダブルスーツ → 舎弟は学ランダンスの右のリーゼント（左の逆立ち髪は「伊藤」と言われたので外す）。GPT指示①最初のコマ（suit_ref_first添付）②2人の全身（coat_group_gpt2＋tetsuo_front添付）を出した。15秒・参照5で見積もる
+- 12/12 14:35 スーツ2人ダンス生成開始 historyId lUcPwqAKmzPBHHU2u42N（14秒720p・参照5：ref_suit14_nohead／suit_first_gpt2／suit_pair_gpt2／tetsuo_front／tetsuo_body_after26、見積2,125、前の残高4,740）
