@@ -206,3 +206,4 @@
 - 12/14 8:58 ボス「伸びたやつ」→ 学ラン3人ダンス（coat_sound.mp4・曲付き）をIG/YouTubeに今日20:30予約（Metricool 466878587）。単発の曲付き版をYouTubeに出すのは初。著作権の申し立てが付いたら音なし版（coat_raw.mp4）に差し替える。結果を見て夜の中庭・白スーツも同じ形で出すか決める
 - 12/15 12:01 YouTubeの学ラン3人ダンス（曲あり・12/14 20:30）が約15時間で1,221回。本編ショートは30〜138回なので10倍以上。著作権の表示は画面上なし → 夜の中庭（12/16 20:30）・白スーツ（12/17 20:30）も曲ありでIG/YT予約
 - 12/15 12:02 ボス「今までのダンスを1日1本出してて」→ IG/YouTubeに毎日20:30（曲あり）で予約：12/16 velvet／12/17 suit／12/18 dance_banchou3_sd_final／12/19 dance_franky_final（学ラン階段）／12/20 foot_sound／12/21 dance_sushi_white_final／12/22 dance_toctoc_room_song／12/23 dance_toctoc_suit_final／12/24 bisou2_final／12/25 dance_remix_final／12/26 dj_beach／12/27 office_music。シャドー・DJマディックス・寿司（黒）・bisou1は似たものがあるので外した
+- 12/16 ボス：TikTokの新ダンスは水曜と土曜に出す → 夜の中庭（velvet）12/16(水)12:00、白スーツ（suit）12/19(土)12:00
