@@ -207,3 +207,4 @@
 - 12/15 12:01 YouTubeの学ラン3人ダンス（曲あり・12/14 20:30）が約15時間で1,221回。本編ショートは30〜138回なので10倍以上。著作権の表示は画面上なし → 夜の中庭（12/16 20:30）・白スーツ（12/17 20:30）も曲ありでIG/YT予約
 - 12/15 12:02 ボス「今までのダンスを1日1本出してて」→ IG/YouTubeに毎日20:30（曲あり）で予約：12/16 velvet／12/17 suit／12/18 dance_banchou3_sd_final／12/19 dance_franky_final（学ラン階段）／12/20 foot_sound／12/21 dance_sushi_white_final／12/22 dance_toctoc_room_song／12/23 dance_toctoc_suit_final／12/24 bisou2_final／12/25 dance_remix_final／12/26 dj_beach／12/27 office_music。シャドー・DJマディックス・寿司（黒）・bisou1は似たものがあるので外した
 - 12/16 ボス：TikTokの新ダンスは水曜と土曜に出す → 夜の中庭（velvet）12/16(水)12:00、白スーツ（suit）12/19(土)12:00
+- 12/16 夜の中庭と白スーツは同じ曲と判明 → TikTokの白スーツは来週12/23(水)12:00に回す。IG/YTも白スーツ(12/17→12/27)とオフィスの廊下(12/27→12/17)を入れ替え
