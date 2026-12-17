@@ -18,3 +18,4 @@
 
 ## 報告
 - 直したことだけを短く。問題がなければ報告しない
+- YouTubeの再生数はMetricoolで自分で見る（getAnalyticsDataByMetrics、brandId 7160310、指標 YTVV02 日時／YTVV17 タイトル／YTVV06 再生／YTVV09 いいね／YTVV08 平均視聴秒）。Metricoolは1〜2日遅れ。ボスにスクショを頼まない
