@@ -261,3 +261,4 @@
 - 12/26 ジャージダンス（TikTok 12/26 12時）の説明文が、つぐみへの返信文「おう、つぐみ。昭和のスーツはな…」になっていた → ボスに伝えた
 - 12/29 16:11 ボスがTikTok #71（12/30）・#72（12/31）の作り直し版を予約
 - 12/29 16:15 ボス：お正月トクトク A（正月の和室・紋付袴）に決定 → お手本 ref_toctoc_leopold の0.8〜10.0秒（9.2秒、最初の0.7秒は漫画キャラなので外す）→ refs/ref_toktok_ny.mp4／_nohead.mp4、最初のコマ posts/toktok_shogatsu/ref_first.png。見積り9〜10秒で約1,365〜1,445。1/1 12時に出す想定
+- 12/29 16:21 ボスOK → お正月トクトク historyId Jj0oqzlggt4JVXt66oM3（9秒・1,365）→ video/dance/toktok_ny_raw.mp4／曲付き toktok_ny_sound.mp4（お手本の0.8秒目から音）／表紙 toktok_ny_cover.jpg「昭和の男、紋付袴でトクトク!!」。4コマ/秒と顔のアップで確認OK。TikTok 1/1 12時（ボス）、IG・YouTube 1/1 20:30
